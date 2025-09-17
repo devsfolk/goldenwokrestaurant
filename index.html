@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Wok - Chinese & Thai Restaurant</title>
+    <meta name="description" content="Authentic Chinese and Thai cuisine at Golden Wok Restaurant. Order delicious dishes for delivery.">
+    <meta name="keywords" content="Chinese food, Thai food, restaurant, delivery, Golden Wok">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <img src="/assets/logo.png" alt="Golden Wok Logo">
+            </div>
+            <div class="contact-info">
+                <p>Order Now: <a href="tel:03154222601">03154222601</a> / <a href="tel:03117025322">03117025322</a></p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" id="cart-icon">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Golden Wok</h1>
+                <p>Authentic Chinese & Thai Cuisine</p>
+            </div>
+            
+            <div class="cuisine-section">
+                <h2>Chinese Cuisine</h2>
+                <p>Experience our authentic Chinese dishes prepared with traditional recipes and fresh ingredients.</p>
+                <button class="order-btn" data-cuisine="chinese">Order Chinese</button>
+            </div>
+            
+            <div class="cuisine-section">
+                <h2>Thai Cuisine</h2>
+                <p>Enjoy the bold flavors of Thailand with our spicy and aromatic Thai dishes.</p>
+                <button class="order-btn" data-cuisine="thai">Order Thai</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="text-center">Our Menu</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All Items</button>
+                <button class="category-btn" data-category="chicken">Chicken</button>
+                <button class="category-btn" data-category="prawns">Prawns</button>
+                <button class="category-btn" data-category="fish">Fish</button>
+                <button class="category-btn" data-category="soup">Soup</button>
+                <button class="category-btn" data-category="starters">Starters</button>
+                <button class="category-btn" data-category="noodles">Noodles</button>
+                <button class="category-btn" data-category="rice">Rice</button>
+                <button class="category-btn" data-category="deals">Deals</button>
+                <button class="category-btn" data-category="family-deals">Family Deals</button>
+            </div>
+            <div class="menu-items">
+                <!-- Chicken Items -->
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/special-chilli-chicken.webp" alt="Special Chilli Chicken" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Special Chilli Chicken</h3>
+                        <p>Spicy and flavorful chicken dish with our special chilli sauce</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/chicken-chilli-dry.jpg" alt="Chicken Chilli Dry with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Chicken Chilli Dry with Egg Fried Rice</h3>
+                        <p>Chicken cooked in dry chilli sauce served with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/crispy-chicken.jpg" alt="Crispy Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Crispy Chicken with Egg Fried Rice</h3>
+                        <p>Crispy fried chicken served with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 600</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/chicken-shashlik.jpg" alt="Chicken Shashlik with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Chicken Shashlik with Egg Fried Rice</h3>
+                        <p>Grilled chicken cubes with vegetables served with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 650</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/ben-kok-chicken.jpg" alt="Ben Kok Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Ben Kok Chicken with Egg Fried Rice</h3>
+                        <p>Traditional Ben Kok style chicken dish with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/chicken-cashew-nuts.jpg" alt="Chicken Cashew Nuts with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Chicken Cashew Nuts with Egg Fried Rice</h3>
+                        <p>Chicken cooked with cashew nuts served with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/dragon-chicken.jpg" alt="Dragon Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Dragon Chicken with Egg Fried Rice</h3>
+                        <p>Spicy dragon style chicken dish with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/chicken-manchurian.jpg" alt="Chicken Manchurian with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Chicken Manchurian with Egg Fried Rice</h3>
+                        <p>Chicken Manchurian served with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/hot-garlic-chicken.jpg" alt="Hot Garlic Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Hot Garlic Chicken with Egg Fried Rice</h3>
+                        <p>Chicken cooked in hot garlic sauce with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/black-pepper-chicken.jpg" alt="Black Pepper Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Black Pepper Chicken with Egg Fried Rice</h3>
+                        <p>Chicken cooked in black pepper sauce with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/mongolian-chicken.jpg" alt="Mongolian Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Mongolian Chicken with Egg Fried Rice</h3>
+                        <p>Mongolian style chicken dish with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/amazon-chicken.jpg" alt="Amazon Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Amazon Chicken with Egg Fried Rice</h3>
+                        <p>Amazon style chicken dish with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/sunzo-chicken.jpg" alt="Sunzo Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Sunzo Chicken with Egg Fried Rice</h3>
+                        <p>Sunzo style chicken dish with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/kung-pao-chicken.jpg" alt="Kung Pao Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Kung Pao Chicken with Egg Fried Rice</h3>
+                        <p>Traditional Kung Pao chicken with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/szechuan-chicken.jpg" alt="Szechuan Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Szechuan Chicken with Egg Fried Rice</h3>
+                        <p>Szechuan style chicken with egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/vegetable-chicken.jpeg" alt="Vegetable Chicken with Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Vegetable Chicken with Egg Fried Rice</h3>
+                        <p>Chicken with mixed vegetables and egg fried rice</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="chicken">
+                    <img src="/assets/images/sweeden-sour-chicken.jpg" alt="Sweeden Sour Chicken" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Sweeden Sour Chicken</h3>
+                        <p>Sweet and sour chicken dish</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Prawns Items -->
+                <div class="menu-card" data-category="prawns">
+                    <img src="/assets/images/black-pepper-prawn.jpg" alt="Black Pepper Prawn" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Black Pepper Prawn</h3>
+                        <p>Prawns cooked in black pepper sauce</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="prawns">
+                    <img src="/assets/images/dragon-prawn.jpg" alt="Dragon Prawn" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Dragon Prawn</h3>
+                        <p>Dragon style prawn dish</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="prawns">
+                    <img src="/assets/images/kung-pao-prawn.jpg" alt="Kung Pao Prawn" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Kung Pao Prawn</h3>
+                        <p>Traditional Kung Pao prawns</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="prawns">
+                    <img src="/assets/images/hot-garlic-prawn.jpg" alt="Hot Garlic Prawn" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Hot Garlic Prawn</h3>
+                        <p>Prawns cooked in hot garlic sauce</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="prawns">
+                    <img src="/assets/images/szechuan-prawn.jpg" alt="Szechuan Prawn" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Szechuan Prawn</h3>
+                        <p>Szechuan style prawns</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="prawns">
+                    <img src="/assets/images/cashew-prawn.jpg" alt="Cashew Prawn" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Cashew Prawn</h3>
+                        <p>Prawns cooked with cashew nuts</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Fish Items -->
+                <div class="menu-card" data-category="fish">
+                    <img src="/assets/images/black-pepper-fish.jpg" alt="Black Pepper Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Black Pepper Fish</h3>
+                        <p>Fish cooked in black pepper sauce</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="fish">
+                    <img src="/assets/images/dragon-fish.jpg" alt="Dragon Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Dragon Fish</h3>
+                        <p>Dragon style fish dish</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="fish">
+                    <img src="/assets/images/amazon-fish.jpg" alt="Amazon Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Amazon Fish</h3>
+                        <p>Amazon style fish dish</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="fish">
+                    <img src="/assets/images/hot-garlic-fish.jpg" alt="Hot Garlic Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Hot Garlic Fish</h3>
+                        <p>Fish cooked in hot garlic sauce</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="fish">
+                    <img src="/assets/images/szechuan-fish.jpg" alt="Szechuan Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Szechuan Fish</h3>
+                        <p>Szechuan style fish dish</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="fish">
+                    <img src="/assets/images/cashew-nuts-fish.jpg" alt="Cashew Nuts Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Cashew Nuts Fish</h3>
+                        <p>Fish cooked with cashew nuts</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 750</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Soup Items -->
+                <div class="menu-card" data-category="soup">
+                    <img src="/assets/images/hot-sour-soup.jpg" alt="Hot & Sour Soup" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Hot & Sour Soup</h3>
+                        <p>Spicy and tangy soup (Single / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 200 / 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="soup">
+                    <img src="/assets/images/corn-soup.jpg" alt="Corn Soup" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Corn Soup</h3>
+                        <p>Creamy corn soup (Single / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 200 / 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="soup">
+                    <img src="/assets/images/szechuan-soup.jpg" alt="Szechuan Soup" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Szechuan Soup</h3>
+                        <p>Szechuan style soup (Single / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 250 / 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="soup">
+                    <img src="/assets/images/noodles-soup.jpg" alt="Noodles Soup" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Noodles Soup</h3>
+                        <p>Soup with noodles (Single / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 290 / 650</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="soup">
+                    <img src="/assets/images/sp-soup.jpg" alt="SP Soup" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>SP Soup</h3>
+                        <p>Special soup (Single / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 290 / 650</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Starters Items -->
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/butter-fried-prawn.jpg" alt="Butter Fried Prawn (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Butter Fried Prawn (6 pcs)</h3>
+                        <p>Butter fried prawns, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/dynamite-prawns.jpg" alt="Dynamite Prawns (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Dynamite Prawns (6 pcs)</h3>
+                        <p>Spicy dynamite prawns, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 350</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/fried-wings.jpg" alt="Fried Wings (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Fried Wings (6 pcs)</h3>
+                        <p>Crispy fried chicken wings, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 450</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/honey-wings.jpg" alt="Honey Wings (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Honey Wings (6 pcs)</h3>
+                        <p>Honey glazed chicken wings, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/chicken-drum-sticks.jpg" alt="Chicken Drum Sticks (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Chicken Drum Sticks (6 pcs)</h3>
+                        <p>Chicken drum sticks, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/finger-fish.jpg" alt="Finger Fish" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Finger Fish</h3>
+                        <p>Crispy finger fish</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/crispy-prawns.jpg" alt="Crispy Prawns (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Crispy Prawns (6 pcs)</h3>
+                        <p>Crispy fried prawns, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 700</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="starters">
+                    <img src="/assets/images/momos.jpg" alt="Momos (6 pcs)" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Momos (6 pcs)</h3>
+                        <p>Steamed dumplings, 6 pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 300</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Noodles Items -->
+                <div class="menu-card" data-category="noodles">
+                    <img src="/assets/images/chicken-chow-mein.jpg" alt="Chicken Chow Mein" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Chicken Chow Mein</h3>
+                        <p>Chicken stir-fried noodles</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 400</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="noodles">
+                    <img src="/assets/images/special-chow-mein.jpg" alt="Special Chow Mein" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Special Chow Mein</h3>
+                        <p>Special stir-fried noodles</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="noodles">
+                    <img src="/assets/images/vegetable-chow-mein.jpg" alt="Vegetable Chow Mein" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Vegetable Chow Mein</h3>
+                        <p>Vegetable stir-fried noodles</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 350</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="noodles">
+                    <img src="/assets/images/prawns-chow-mein.jpg" alt="Prawns Chow Mein" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Prawns Chow Mein</h3>
+                        <p>Prawns stir-fried noodles</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 650</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="noodles">
+                    <img src="/assets/images/thai-noodles.jpg" alt="Thai Noodles" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Thai Noodles</h3>
+                        <p>Traditional Thai style noodles</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 600</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Deals Items -->
+                <div class="menu-card" data-category="deals">
+                    <img src="/assets/images/deal-1.jpg" alt="Deal 1" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Deal 1</h3>
+                        <p>Sunzu Chicken with Rice + 1 Pc Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="deals">
+                    <img src="/assets/images/deal-2.jpg" alt="Deal 2" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Deal 2</h3>
+                        <p>Dragon Chicken with Rice + 1 Pc Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="deals">
+                    <img src="/assets/images/deal-3.jpg" alt="Deal 3" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Deal 3</h3>
+                        <p>Black Pepper Chicken with Rice + 1 Pc Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="deals">
+                    <img src="/assets/images/deal-4.jpg" alt="Deal 4" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Deal 4</h3>
+                        <p>Manchurian Chicken with Rice + 1 Pc Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 500</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="deals">
+                    <img src="/assets/images/deal-5.jpg" alt="Deal 5" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Deal 5</h3>
+                        <p>Manchurian Half Chow Mein + 1 Pc Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 550</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Rice Items -->
+                <div class="menu-card" data-category="rice">
+                    <img src="/assets/images/masala-rice.jpg" alt="Masala Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Masala Rice</h3>
+                        <p>Flavorful masala rice (Half / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 250 / 380</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="rice">
+                    <img src="/assets/images/vegetable-rice.jpg" alt="Vegetable Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Vegetable Rice</h3>
+                        <p>Rice with mixed vegetables (Half / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 170 / 280</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="rice">
+                    <img src="/assets/images/egg-fried-rice.jpg" alt="Egg Fried Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Egg Fried Rice</h3>
+                        <p>Rice fried with eggs (Half / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 220 / 330</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="rice">
+                    <img src="/assets/images/special-rice.jpg" alt="Special Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Special Rice</h3>
+                        <p>Our special rice dish (Half / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 250 / 380</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="rice">
+                    <img src="/assets/images/plain-rice.jpg" alt="Plain Rice" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>Plain Rice</h3>
+                        <p>Simple steamed rice (Half / Full)</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 150 / 250</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Family Deals Items -->
+                <div class="menu-card" data-category="family-deals">
+                    <img src="/assets/images/2-person-deal.jpg" alt="2 Person Deal" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>2 Person Deal</h3>
+                        <p>Black Pepper Chicken + Egg Fried Rice + Chicken Chow Mein (Half) + 2 Pc Chicken Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 1050</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="family-deals">
+                    <img src="/assets/images/4-person-family-deal.jpg" alt="4 Person Family Deal" loading="lazy">
+                    <div class="menu-card-content">
+                        <h3>4 Person Family Deal</h3>
+                        <p>Chicken Manchurian + Sunzu Chicken + Black Pepper Chicken + Chicken Chow Mein (Half) + 3 Egg Fried Rice + 4 Pc Chicken Drum Stick</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rs. 2100</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart" id="cart">
+        <div class="cart-header">
+            <h2>Your Order</h2>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be populated by JavaScript -->
+        </div>
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">Rs. 0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </section>
+
+    <!-- Checkout Section -->
+    <section class="checkout" id="checkout">
+        <div class="container">
+            <h2 class="text-center">Checkout</h2>
+            <form class="checkout-form" id="checkout-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customer-name">Full Name *</label>
+                        <input type="text" id="customer-name" name="customer-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-phone">Phone Number *</label>
+                        <input type="tel" id="customer-phone" name="customer-phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="customer-address">Delivery Address *</label>
+                    <textarea id="customer-address" name="customer-address" rows="3" required></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="delivery-method">Delivery Method</label>
+                        <select id="delivery-method" name="delivery-method">
+                            <option value="home-delivery">Home Delivery</option>
+                            <option value="pickup">Pickup</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="payment-method">Payment Method</label>
+                        <select id="payment-method" name="payment-method">
+                            <option value="cash-on-delivery">Cash on Delivery</option>
+                            <option value="online-payment">Online Payment</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Place Order via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="text-center">Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-method">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <p>Call us: <a href="tel:03154222601">03154222601</a> / <a href="tel:03117025322">03117025322</a></p>
+                    </div>
+                </div>
+                <div class="contact-method">
+                    <div class="contact-icon">💬</div>
+                    <div>
+                        <p>WhatsApp: <a href="https://wa.me/03154222601">03154222601</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="location">
+                <h3>Our Location</h3>
+                <p>Golden Wok Restaurant<br>123 Food Street, Karachi, Pakistan</p>
+                <div class="map-container">
+                    <!-- Map will be embedded here -->
+                    <p class="text-center">Map Location</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="/assets/logo.png" alt="Golden Wok Logo">
+                </div>
+                <div class="footer-contact">
+                    <p>Order Now: <a href="tel:03154222601">03154222601</a> / <a href="tel:03117025322">03117025322</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/03154222601">03154222601</a></p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">🐦</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Golden Wok Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

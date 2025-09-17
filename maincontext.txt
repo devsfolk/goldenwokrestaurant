@@ -1,0 +1,85 @@
+🟢 MAIN CONTEXT — Golden Wok Website Project
+
+Project Goal:
+Build a fast, lightweight, mobile-first single-page website for Golden Wok — Chinese & Thai Shop using only vanilla HTML, CSS, and JavaScript (no frameworks).
+
+Deliverables:
+- index.html
+- styles.css
+- app.js
+- /assets/ (images, logo, favicon, JSON maps — include bg.png, logo.png, favicon.ico, and /assets/images/)
+- image-map.json
+- README.md
+
+Theme & Branding:
+- Dark Red + Gold accents (premium Chinese vibe).
+- Subtle textures, elegant typography.
+- Smooth, minimal micro-interactions (avoid heavy animations).
+- Mobile-first design (99% visitors).
+- Website background image file must be /assets/bg.png.
+- Website must include a premium, creative logo.png and favicon.ico placed in /assets/.
+
+Branding & Visuals Requirements:
+- Logo & favicon: premium and creative (noodles bowl with chopsticks, vector-like, clear on dark red background).
+- Background: use /assets/bg.png as main site background.
+- Hero section visuals: display distinct visuals for Chinese cuisine and Thai cuisine (separate cards or slides) with text and an Order button for each (because both cuisines are in the menu).
+- Food images: No placeholders. Use real production-ready food images gathered from Google or other free/royalty-free sources and stored in /assets/images/. (Agent must fetch and save real images — do not leave dummy content.)
+- All images must be optimized and lazy-loaded.
+
+Contact & Ordering:
+- Orders must be received via WhatsApp on this number: https://wa.me/923154222601
+- Both contact numbers must be displayed on the website footer/header exactly as: 03154222601 / 03117025322
+
+Functional Requirements:
+- Cart with WhatsApp Checkout Integration (with thumbnails).
+- Cart persists with localStorage.
+- Each product has: name, price, thumbnail, add-to-cart button.
+- Cart: qty controls, remove, subtotal.
+- Checkout button opens WhatsApp draft message.
+
+WhatsApp Order Format (with product thumbnails):
+On checkout, system generates WhatsApp draft using wa.me or whatsapp://send.
+Message must include:
+- Order number (timestamp or incremental).
+- Product name + quantity.
+- Product thumbnail URL (from /assets/images/ or image-map.json).
+- Customer Name, Phone, Address (all required).
+- WhatsApp auto-previews URLs as thumbnails.
+
+Professional structured layout, e.g.:
+🛒 New Order Received (Order #12345)
+
+1x Chinese Rice
+https://goldenwok.com/assets/chinese-rice.jpg
+
+2x Special Chilli Chicken
+https://goldenwok.com/assets/chilli-chicken.jpg
+
+👤 Customer: Ali Khan
+📞 Customer: Phone Number
+🏠 Address: DHA Phase 2, Lahore
+
+Mandatory Checkout Form:
+- Fields: Name*, Phone*, Address* (all required).
+- Delivery Method: Home Delivery / Pickup.
+- Payment Method: Cash on Delivery / Online Payment.
+
+Technical Guidelines:
+- Mobile-first responsive layout.
+- Plain CSS (BEM / utility classes).
+- Lazy loading for images.
+- Use semantic HTML + ARIA labels.
+- Optimize for SEO (meta, OG tags).
+- Cart & Checkout logic in app.js (well-commented).
+- Lighthouse Mobile Score → must be high.
+- Location map must load correctly with Google Maps iframe embed.
+
+Rule for Agent:
+👉 Do not change, replace, or add anything by yourself. Only make changes exactly when instructed step by step.
+
+Strict Requirements (non-negotiable):
+- Use real food images (no placeholders). Images must be stored under /assets/images/ and mapped in image-map.json.
+- Background must be /assets/bg.png.
+- Display contact numbers 03154222601 / 03117025322 where specified.
+- WhatsApp orders must go to https://wa.me/923154222601 and include thumbnails (image URLs).
+- All links, visuals, logo, favicon, map, and functionality must work as described — strict orders only.

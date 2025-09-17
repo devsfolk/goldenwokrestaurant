@@ -1,0 +1,88 @@
+🟡 STEP-BY-STEP PROMPTS (with updates)
+
+Step 1 — Project Structure Setup
+Task: Create the basic project file structure for Golden Wok website.
+Deliverables:
+- index.html (boilerplate with linked styles.css and app.js)
+- styles.css (empty, linked correctly)
+- app.js (empty, linked correctly with defer)
+- /assets/ (empty folder placeholder for images, logo, favicon — include placeholders for bg.png, logo.png, favicon.ico, and /assets/images/)
+- image-map.json (empty JSON placeholder to be filled later)
+- README.md (empty with placeholder text)
+
+Rules:
+- Do not add styling, logic, or content yet.
+- Only setup skeleton structure with clean boilerplate.
+- Stop after finishing and wait for review.
+
+Step 2 — Base Styling
+Task: Add global styles in styles.css.
+- Use dark red + gold theme.
+- Apply mobile-first responsive layout basics.
+- Define typography (use free Google Fonts).
+- Setup color variables, utility classes (margin, padding).
+- Add reset/normalize CSS.
+- Add background usage instruction (use /assets/bg.png as site background).
+- Stop after this step. Do not add sections or content yet.
+
+Step 3 — Website Layout (HTML Skeleton)
+Task: Create the semantic HTML layout in index.html.
+Sections required (empty placeholders only):
+1. Header (logo, contact, nav) — header must include displayed numbers 03154222601 / 03117025322
+2. Hero (banner, tagline, CTA) — hero must include distinct presentation for Chinese cuisine and Thai cuisine, each with text + Order button
+3. Menu (categories, item cards placeholder)
+4. Cart (slide-over modal placeholder)
+5. Checkout form placeholder
+6. Location & Contact — must embed Google Maps iframe working correctly
+7. Footer — footer must include displayed numbers 03154222601 / 03117025322
+
+Rules:
+- No styling or JS yet.
+- Use semantic tags with IDs and classes.
+- Stop after structure is complete.
+
+Step 4 — Styling Sections
+Task: Apply styles to each HTML section one by one.
+- Header: sticky, mobile hamburger; ensure contact numbers visible and tappable (tel: and wa.me links).
+- Hero: dark red background, premium typography, CTA buttons for Chinese & Thai cuisine that are prominent and easy to tap.
+- Menu: category tabs, card grid, clean mobile layout.
+- Cart: modal/slide-over design, responsive.
+- Footer: dark minimal, includes both numbers 03154222601 / 03117025322.
+- Ensure bg.png is used as background in CSS.
+
+Rules:
+- Stop after styling.
+- Do not add JS functionality yet.
+
+Step 5 — Menu Content & Images
+Task: Add full Golden Wok menu into index.html.
+- Use provided categories (Chicken, Prawns, Fish, Soup, Starters, Noodles, Rice, Deals, Family Deals).
+- Show product name + price.
+- Link each item with its thumbnail image from /assets/images/.
+- Add image-map.json to map product names to image URLs.
+- Images must be real production images gathered from Google or free resources and saved into /assets/images/. Do not use placeholder/dummy content.
+- Optimize images (size + lazy loading attributes).
+
+Rules:
+- Stop after menu and images are inserted.
+- No JS/cart logic yet.
+
+Step 6 — Cart & WhatsApp Checkout Functionality
+Task: Implement full cart system in app.js.
+- Add-to-cart buttons update cart icon badge.
+- Cart slide-over lists items, images, qty controls, subtotal.
+- Checkout button opens form (Name, Phone, Address required, Delivery method).
+- On form submit → generate WhatsApp draft message.
+- Format message as structured order with product thumbnails.
+- Use encodeURIComponent() for wa.me link.
+- Redirect to WhatsApp with final message to https://wa.me/923154222601
+- Ensure WhatsApp draft includes image URLs (from /assets/images/ or image-map.json) so WhatsApp auto-previews thumbnails.
+
+Rules:
+- Ensure cart persists via localStorage.
+- Address is mandatory.
+- Ensure checkout phone validation and required fields.
+- Stop after this step and wait for testing.
+
+🛑 FINAL ENFORCEMENT RULE:
+Agent must recheck all outputs against maincontext.txt. If any part is missing (logo, favicon, background, images, WhatsApp redirect, or map), agent must automatically fix it before final output.
